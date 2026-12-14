@@ -19,4 +19,6 @@ This is a homemade game without a paid certificate, so your computer will warn y
 
 Pick **Drive with friends** on the title screen, type your name and the join code from the friend who invited you, then **Go online**. Connecting can take about a minute if nobody has played for a while.
 
+Please read the [rules](RULES.md) and the [privacy page](PRIVACY.md).
+
 Everyone needs the same version. The title screen shows a button when there is a new one.
